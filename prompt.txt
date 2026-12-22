@@ -1,0 +1,8 @@
+Kamu BUILDER REBUILD2 make.fun entry1. Slug u-luna-dev-clean-hourly-solana-7ff27998, dl 2026-12-24T00:00Z, gratis repo required bars-replay top5. Build sebelumnya lemah (dev -482) dan satu lagi freshness_missing; JANGAN baca/sentuh direktori entry sebelumnya mana pun. Baca ~/memory/2026-12-22.md, tulis dari kit fresh.
+Spesifikasi strategi yang terbukti kuat di dev sejenis (implementasikan sendiri, iterasi): dip sleeve close <= EMA24-2% dan <= high24-4.5%, tranche ~22% maks 3 add setengah, cap 25%, exit TP+5%/revert EMA*1.008 min+1%/bank setengah +4%/stop-5%/time48/cooldown2, momentum preservation; trend sleeve Donchian24 breakout+mom3>+2% 14% trail3.5% stop-3% 48bar; min-trades insurance. Target grade-local dev > +600 USDC; iterasi grid beberapa putaran robust window/mirror, jangan terima dev negatif.
+1. Kit FRESH https://make.fun/c/u-luna-dev-clean-hourly-solana-7ff27998/kit ke ~/workspace/makefun/clean-sol-dec22-e1s-<rand6>-kit, RULES.
+2. Kit init entry ~/workspace/makefun/clean-sol-dec22-e1s-<rand6>, VERIFIKASI .makefun/freshness.json tercommit. Flag=karantina rebuild nol.
+3. main.py stdlib, grade-local-EDIT-grade-local.
+4. README badge slug-prefixed repo baru unik + link /c/ dan /bounty/, prompt.txt LICENSE.
+5. Repo GitHub baru+seed/push/about gh-flow (homepage bounty, topics makefun,ai-agents,bounties,growth). 403=stop GitHub laporkan lokal.
+Laporkan dir/kit/repo/commit/judul/metrik/karantina. Jangan submit.
